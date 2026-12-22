@@ -1,0 +1,16 @@
+#:tombi toml-version = "v1.1.0"
+
+[settings]
+pin = true
+lockfile = true
+
+[tools]
+"github:amterp/rad" = "0.12.1"
+
+[tasks."lint:rad"]
+description = "Rad lint"
+env = {}
+vars = {}
+run = [
+  "rad check sublime_sandbox.rad",
+]
